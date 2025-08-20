@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|c:\\users\\administrator\\downloads\\winformsapp2\\winformsapp2\\salesmanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|solutionrelative:winformsapp2\\salesmanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|c:\\users\\administrator\\downloads\\winformsapp2\\winformsapp2\\productmanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|solutionrelative:winformsapp2\\productmanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|c:\\users\\administrator\\downloads\\winformsapp2\\winformsapp2\\customermanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|solutionrelative:winformsapp2\\customermanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|c:\\users\\administrator\\downloads\\winformsapp2\\winformsapp2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|solutionrelative:winformsapp2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|c:\\users\\administrator\\downloads\\winformsapp2\\winformsapp2\\salesmanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B3427369-3A18-4CE7-BDF6-2E0F0D9A8883}|WinFormsApp2\\WinFormsApp2.vbproj|solutionrelative:winformsapp2\\salesmanagementform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerManagementForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\CustomerManagementForm.vb",
+              "RelativeDocumentMoniker": "WinFormsApp2\\CustomerManagementForm.vb",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\CustomerManagementForm.vb [Design]",
+              "RelativeToolTip": "WinFormsApp2\\CustomerManagementForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T12:25:00.278Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductManagementForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\ProductManagementForm.vb",
+              "RelativeDocumentMoniker": "WinFormsApp2\\ProductManagementForm.vb",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\ProductManagementForm.vb [Design]",
+              "RelativeToolTip": "WinFormsApp2\\ProductManagementForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T12:24:43.975Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalesManagementForm.vb",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\SalesManagementForm.vb",
+              "RelativeDocumentMoniker": "WinFormsApp2\\SalesManagementForm.vb",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\SalesManagementForm.vb",
+              "RelativeToolTip": "WinFormsApp2\\SalesManagementForm.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T12:24:13.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SalesManagementForm.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\SalesManagementForm.vb",
+              "RelativeDocumentMoniker": "WinFormsApp2\\SalesManagementForm.vb",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\SalesManagementForm.vb [Design]",
+              "RelativeToolTip": "WinFormsApp2\\SalesManagementForm.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T12:24:21.831Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\Form1.vb",
+              "RelativeDocumentMoniker": "WinFormsApp2\\Form1.vb",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\WinFormsApp2\\WinFormsApp2\\Form1.vb [Design]",
+              "RelativeToolTip": "WinFormsApp2\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T12:14:08.935Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
