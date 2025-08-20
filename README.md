@@ -1,40 +1,49 @@
-# Hệ thống Quản lý Bán hàng - WinForms Application
+# 🏪 Hệ thống Quản lý Bán hàng - Sales Management System
 
-## Mô tả dự án
-Ứng dụng quản lý bán hàng được xây dựng bằng VB.NET WinForms và SQL Server, bao gồm 4 form chính:
-1. **Form Menu chính** - Điều hướng các chức năng
-2. **Form Quản lý Sản phẩm** - Thêm, sửa, xóa, tìm kiếm sản phẩm
-3. **Form Quản lý Khách hàng** - Quản lý thông tin khách hàng
-4. **Form Quản lý Bán hàng** - Tạo hóa đơn, xem chi tiết bán hàng
-5. **Form Báo cáo** - Báo cáo doanh thu, sản phẩm, khách hàng
+[![.NET](https://img.shields.io/badge/.NET-8.0-blue.svg)](https://dotnet.microsoft.com/download)
+[![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](LICENSE)
+[![VB.NET](https://img.shields.io/badge/Language-VB.NET-purple.svg)](https://docs.microsoft.com/en-us/dotnet/visual-basic/)
 
-## Cơ sở dữ liệu
-Hệ thống sử dụng 4 bảng chính:
-- **Categories** - Danh mục sản phẩm
-- **Products** - Thông tin sản phẩm
-- **Customers** - Thông tin khách hàng
-- **Sales** - Hóa đơn bán hàng
-- **SaleDetails** - Chi tiết hóa đơn
+## 📖 Mô tả dự án (Project Description)
 
-## Cài đặt và Chạy ứng dụng
+Ứng dụng quản lý bán hàng toàn diện được xây dựng bằng **VB.NET WinForms** và **SQL Server**. Hệ thống cung cấp các tính năng quản lý hoàn chỉnh cho doanh nghiệp nhỏ và vừa.
 
-### 1. Yêu cầu hệ thống
-- .NET 8.0 hoặc cao hơn
-- SQL Server (LocalDB, Express, hoặc Full version)
-- Visual Studio 2022 hoặc cao hơn
+**A comprehensive sales management application built with VB.NET WinForms and SQL Server, providing complete management features for small to medium businesses.**
 
-### 2. Thiết lập cơ sở dữ liệu
-1. Mở SQL Server Management Studio
+### 🚀 Tính năng chính (Key Features)
+1. **🏠 Form Menu chính** - Điều hướng các chức năng (Main Menu Navigation)
+2. **📦 Form Quản lý Sản phẩm** - CRUD operations cho sản phẩm (Product Management)
+3. **👥 Form Quản lý Khách hàng** - Quản lý thông tin khách hàng (Customer Management)
+4. **💰 Form Quản lý Bán hàng** - Tạo hóa đơn, xem chi tiết (Sales Management)
+5. **📊 Form Báo cáo** - Báo cáo doanh thu, thống kê (Reports & Analytics)
+
+## 🗄️ Cơ sở dữ liệu (Database Schema)
+Hệ thống sử dụng 5 bảng chính:
+- **Categories** - Danh mục sản phẩm (Product Categories)
+- **Products** - Thông tin sản phẩm (Product Information)
+- **Customers** - Thông tin khách hàng (Customer Information)
+- **Sales** - Hóa đơn bán hàng (Sales Orders)
+- **SaleDetails** - Chi tiết hóa đơn (Order Details)
+
+## 🚀 Cài đặt và Chạy ứng dụng (Installation & Setup)
+
+### 📋 1. Yêu cầu hệ thống (System Requirements)
+- **.NET 8.0** hoặc cao hơn
+- **SQL Server** (LocalDB, Express, hoặc Full version)
+- **Visual Studio 2022** hoặc cao hơn
+
+### 🔧 2. Thiết lập cơ sở dữ liệu (Database Setup)
+1. Mở **SQL Server Management Studio**
 2. Thực thi file `Database_SalesManagement.sql` để tạo cơ sở dữ liệu và dữ liệu mẫu
 3. Cập nhật chuỗi kết nối trong file `DatabaseConnection.vb`:
    ```vb
    Private Shared connectionString As String = "Data Source=.;Initial Catalog=SalesManagement;Integrated Security=True"
    ```
 
-### 3. Chạy ứng dụng
+### ▶️ 3. Chạy ứng dụng (Running the Application)
 1. Mở file `WinFormsApp2.sln` trong Visual Studio
-2. Build solution (Ctrl + Shift + B)
-3. Chạy ứng dụng (F5)
+2. Build solution (`Ctrl + Shift + B`)
+3. Chạy ứng dụng (`F5`)
 
 ## Tính năng chính
 
@@ -131,8 +140,26 @@ Hệ thống được cài đặt sẵn với:
 - Tự động cập nhật tồn kho khi bán hàng
 - Hỗ trợ xuất báo cáo định dạng CSV
 
-## Liên hệ hỗ trợ
+## 🤝 Đóng góp (Contributing)
+Chúng tôi hoan nghênh các đóng góp! Vui lòng tạo pull request hoặc mở issue để thảo luận về các thay đổi bạn muốn thực hiện.
+
+**We welcome contributions! Please feel free to submit pull requests or open issues to discuss changes you'd like to make.**
+
+## 📝 License
+Dự án này được cấp phép theo **Apache License 2.0**. Xem file [LICENSE](LICENSE) để biết thêm chi tiết.
+
+**This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.**
+
+## 🆘 Liên hệ hỗ trợ (Support)
 Nếu có vấn đề trong quá trình sử dụng, vui lòng kiểm tra:
 1. Kết nối SQL Server
 2. Cơ sở dữ liệu đã được tạo
-3. Chuỗi kết nối trong DatabaseConnection.vb
+3. Chuỗi kết nối trong `DatabaseConnection.vb`
+
+**If you encounter issues, please check:**
+1. SQL Server connection
+2. Database has been created
+3. Connection string in `DatabaseConnection.vb`
+
+---
+⭐ **Nếu dự án hữu ích, hãy cho một star! (If this project helps you, please give it a star!)**
